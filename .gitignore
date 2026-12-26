@@ -1,0 +1,60 @@
+# Dependencies & Environments
+node_modules/
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Build & Release Artifacts
+.next/
+out/
+dist/
+dist-electron/
+build/
+release/
+*.exe
+*.msi
+*.dll
+*.so
+*.dylib
+
+# Secrets & Config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.dat
+
+# Databases, Backups & Logs
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.bak
+*.sql.gz
+backups/
+*.log
+
+# Archives & Media Binaries
+*.zip
+*.7z
+*.rar
+*.mp4
+*.mov
+
+# IDE & OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+.pytest_cache/
+.mypy_cache/
+.turbo/
+.vercel/
+.gmp_cache/
